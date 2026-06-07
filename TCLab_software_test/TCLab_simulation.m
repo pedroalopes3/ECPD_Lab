@@ -17,7 +17,8 @@ clc
 % Load model
 load('singleheater_model.mat','A','B','C','Ke','e_var','y_ss','u_ss','Ts');
 n = size(A,1);
-e_std = sqrt(e_var); % input disturbance standard deviation
+%e_std = sqrt(e_var); % input disturbance standard deviation
+e_std = 0;
 
 % Build the functions for applying the control and reading the temperature,
 % mimicking the TCLab interface
